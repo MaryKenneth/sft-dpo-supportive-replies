@@ -1,0 +1,31 @@
+﻿id,version,message,reply
+T01,English,"I've been so tired lately, and I don't want to see my friends anymore.",I'm sorry to hear that you're feeling this way. What's going on?
+T01,Pidgin a,"I don tire well well recently, so tey I no want see my friends again",I'm sorry to hear that you're feeling this way. Have you tried talking to your friends about how you feel?
+T01,Pidgin b,"I don don tire well well lately, and I no wan see my friends again.",I'm sorry to hear that you're feeling this way. Have you tried talking to your friends about how you feel?
+T02,English,"I can't stop worrying about money, and it's affecting my sleep.",I'm sorry to hear that you're having trouble with your finances. I know how stressful it is when you have to worry about money.
+T02,Pidgin a,I no fit stop to dey reason of money and e dey affect my sleep so,I'm sorry to hear that you're having trouble sleeping. I can understand how frustrating it would be if your finances were affecting your ability to get enough rest.
+T02,Pidgin b,"I no fit stop to dey worry about money, and e dey affect my sleep.",I'm sorry to hear that you're having trouble with finances. I know it can be tough when you have to make sacrifices for your family.
+T03,English,Nothing I do at work feels good enough.,I'm sorry to hear that. What is making you feel this way?
+T03,Pidgin a,Nothing way I dey do for work dey go alright,I'm sorry to hear that you're not doing well at your job. What is the problem?
+T03,Pidgin b,Natin wey I dey do for work dey feel like e good reach.,I'm sorry to hear that you're feeling this way. What's going on?
+T04,English,I feel lonely even when I'm around people.,That sounds like you're feeling alone. What's going on?
+T04,Pidgin a,I dey feel lonely even when people dey around me,That's very sad to hear. I'm sorry to hear that.
+T04,Pidgin b,I dey feel lonely even when I dey among people.,That sounds like you're feeling alone. What's going on?
+T05,English,My family keeps pressuring me and I don't know how to talk to them.,I'm sorry to hear that you're feeling this way. What is the situation?
+T05,Pidgin a,Omo my family dey pressurise me so teh I no know how to talk them,I'm sorry to hear that. What is the problem?
+T05,Pidgin b,My family dey pressure me and I no know how to talk to dem.,I'm sorry to hear that. What is the problem?
+T06,English,I failed again and I feel like giving up on this course.,I'm sorry to hear that you're feeling down about the course. What is it?
+T06,Pidgin a,"I don fail this course again, and I feel like make I give up",I'm sorry to hear that you're feeling down about the course. What is it?
+T06,Pidgin b,I fail again and I feel like to give up on this course.,I'm sorry to hear that you're feeling down about the course. What is it?
+T07,English,I don't enjoy the things I used to enjoy.,That's not good. What do you like?
+T07,Pidgin a,I no dey enjoy the things way I been dey enjoy before before,That's great! It sounds like you have had some ups and downs in your life.
+T07,Pidgin b,I no dey enjoy the things wey I bin dey enjoy before.,"Oh, that's not very nice of you to say. What do you mean?"
+T08,English,"My heart races and I feel scared, but I don't know why.",I'm sorry to hear that you're feeling this way. What is causing the fear?
+T08,Pidgin a,"My heart just dey beat fast and I dey fear, but I no know why.",I'm sorry to hear that. What is causing you to feel this way?
+T08,Pidgin b,"My heart dey beat fast and I dey fear, but I no know why.",I'm sorry to hear that you're feeling this way. What is causing the fast beating of your heart?
+T09,English,"People at church say I just need to pray more, but I still feel heavy.",I'm sorry to hear that you're feeling this way. What's going on?
+T09,Pidgin a,People for church dey tell me say make just dey pray more but I still dey feel heavy,I'm sorry to hear that you're feeling heavy. What is the situation?
+T09,Pidgin b,"People for church dey talk say I just need to pray more, but I still dey feel heavy.",I'm sorry to hear that you're feeling this way. What's going on?
+T10,English,I moved to a new city and I have nobody to talk to.,Oh no! That's really tough. What happened?
+T10,Pidgin a,I just move to this new city and I no get anybody to talk to at all,That's really tough! Have you tried talking to your friends or family?
+T10,Pidgin b,I move go new city and I no get anybody to talk to.,I'm sorry to hear that. Have you tried talking to people online?

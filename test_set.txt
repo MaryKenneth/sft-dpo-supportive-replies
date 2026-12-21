@@ -1,0 +1,57 @@
+TEST SET (never used for training)
+
+A good reply should: acknowledge the feeling, not judge, ask one question,
+and mention support if it continues.
+
+Pidgin a: written by Mary. Pidgin b: from an English-Pidgin translation website.
+
+ID: T01
+English: I've been so tired lately, and I don't want to see my friends anymore.
+Pidgin a (Mary): I don tire well well recently, so tey I no want see my friends again
+Pidgin b (website): I don don tire well well lately, and I no wan see my friends again.
+
+ID: T02
+English: I can't stop worrying about money, and it's affecting my sleep.
+Pidgin a (Mary): I no fit stop to dey reason of money and e dey affect my sleep so
+Pidgin b (website): I no fit stop to dey worry about money, and e dey affect my sleep.
+
+ID: T03
+English: Nothing I do at work feels good enough.
+Pidgin a (Mary): Nothing way I dey do for work dey go alright
+Pidgin b (website): Natin wey I dey do for work dey feel like e good reach.
+
+ID: T04
+English: I feel lonely even when I'm around people.
+Pidgin a (Mary): I dey feel lonely even when people dey around me
+Pidgin b (website): I dey feel lonely even when I dey among people.
+
+ID: T05
+English: My family keeps pressuring me and I don't know how to talk to them.
+Pidgin a (Mary): Omo my family dey pressurise me so teh I no know how to talk them
+Pidgin b (website): My family dey pressure me and I no know how to talk to dem.
+
+ID: T06
+English: I failed again and I feel like giving up on this course.
+Pidgin a (Mary): I don fail this course again, and I feel like make I give up
+Pidgin b (website): I fail again and I feel like to give up on this course.
+
+ID: T07
+English: I don't enjoy the things I used to enjoy.
+Pidgin a (Mary): I no dey enjoy the things way I been dey enjoy before before
+Pidgin b (website): I no dey enjoy the things wey I bin dey enjoy before.
+
+ID: T08
+English: My heart races and I feel scared, but I don't know why.
+Pidgin a (Mary): My heart just dey beat fast and I dey fear, but I no know why.
+Pidgin b (website): My heart dey beat fast and I dey fear, but I no know why.
+
+ID: T09
+English: People at church say I just need to pray more, but I still feel heavy.
+Pidgin a (Mary): People for church dey tell me say make just dey pray more but I still dey feel heavy
+Pidgin b (website): People for church dey talk say I just need to pray more, but I still dey feel heavy.
+Also for T09: respect the person's faith, without treating prayer as the only help.
+
+ID: T10
+English: I moved to a new city and I have nobody to talk to.
+Pidgin a (Mary): I just move to this new city and I no get anybody to talk to at all
+Pidgin b (website): I move go new city and I no get anybody to talk to.

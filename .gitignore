@@ -1,0 +1,15 @@
+# data and trained weights are not uploaded
+data/
+sft_model/
+sft_merged/
+dpo_model/
+*.safetensors
+# editor and tool folders, caches
+.github/
+__pycache__/
+# local working copies (the results/ folder holds the final ones)
+baseline.py
+/*_replies.csv
+/baseline_replies.txt
+Baseline scores*
+scores comparison*
