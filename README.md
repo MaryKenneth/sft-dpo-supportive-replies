@@ -50,7 +50,7 @@ python generate.py dpo_model dpo sft_merged
 python generate.py                      # the original model, for the baseline
 ```
 
-Everything was run on a laptop with a 4 GB RTX GPU.
+Everything was run on a laptop with a 4 GB RTX GPU, with Python packages at these versions: torch 2.14.1 (CUDA 12.6), transformers 5.27.1, trl 1.20.0, peft 0.22.0, datasets 5.2.0. Newer or older TRL versions may need small changes to argument names.
 
 ## Settings
 
